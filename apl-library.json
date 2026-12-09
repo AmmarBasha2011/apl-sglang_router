@@ -1,20 +1,20 @@
 {
-  "name": "sglang_router",
-  "package": "sglang-router",
-  "version": "1.0.0",
-  "title": "مكتبة sglang_router — مكتبة sglang_router للغة APL للغة APL",
-  "description": "مكتبة sglang_router للغة APL. كلمات عربية للغة APL تلف حزمة sglang_router.",
-  "entry": "sglang_router_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sglang-router"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sglang_router"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sglang_router"
+ "name": "sglang_router",
+ "package": "sglang-router",
+ "version": "1.0.0",
+ "title": "مكتبة sglang_router للغة APL",
+ "description": "مكتبة sglang_router للغة APL. كلمات عربية للغة APL تلف حزمة sglang_router.",
+ "entry": "sglang_router_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sglang-router"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sglang_router"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sglang_router"
 }
